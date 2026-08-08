@@ -73,7 +73,7 @@ http://localhost:3000
 
 The application is deployed and available online:
 
-**Live Demo:** YOUR_DEPLOYMENT_LINK
+**Live Demo:** https://career-tracker-dashboard.vercel.app/
 
 ## Relevant Information
 

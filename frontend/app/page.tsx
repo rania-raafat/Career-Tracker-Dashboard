@@ -71,8 +71,7 @@ export default function Home() {
               lg:text-xl
             "
           >
-            Organize job applications, monitor interviews, analyze opportunities
-            with AI, and stay on top of your career journey in one place.
+            Organize job applications, monitor interviews, analyze opportunities, and stay on top of your career journey in one place.
           </p>
 
           <div
