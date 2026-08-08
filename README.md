@@ -88,5 +88,5 @@ The application is designed to provide a simple and practical solution for manag
 **Rania Raafat**
 
 * GitHub: https://github.com/rania-raafat
-* LinkedIn: linkedin.com/in/rania-raafat
+* LinkedIn: https://www.linkedin.com/in/rania-raafat/
 * Portfolio: https://portfolio-mauve-five-47.vercel.app/
