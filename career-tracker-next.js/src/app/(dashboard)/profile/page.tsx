@@ -7,7 +7,7 @@ import {
   getProfile,
   saveProfile,
   getApplications,
-} from "@/src/lib/local-storage";
+} from "@/lib/local-storage";
 
 export default function ProfilePage() {
   const [profile, setProfile] = useState(() => getProfile());

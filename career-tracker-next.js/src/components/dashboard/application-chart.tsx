@@ -1,7 +1,7 @@
 "use client";
 
 import { ResponsiveContainer, AreaChart, Area, XAxis, Tooltip } from "recharts";
-import { Application } from "@/src/types/application";
+import { Application } from "@/types/application";
 interface Props {
   applications: Application[];
 }

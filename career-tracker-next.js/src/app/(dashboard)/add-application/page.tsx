@@ -4,14 +4,14 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { v4 as uuidv4 } from "uuid";
 import { toast } from "sonner";
-import { ApplicationStatus } from "@/src/types/application";
+import { ApplicationStatus } from "@/types/application";
 
 import {
   applicationSchema,
   ApplicationFormData,
-} from "@/src/lib/application.schema";
+} from "@/lib/application.schema";
 
-import { saveApplication } from "@/src/lib/local-storage";
+import { saveApplication } from "@/lib/local-storage";
 
 export default function AddApplicationPage() {
   const {

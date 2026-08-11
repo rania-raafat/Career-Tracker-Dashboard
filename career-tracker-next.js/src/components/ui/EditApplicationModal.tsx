@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { X } from "lucide-react";
 
-import { Application } from "@/src/types/application";
+import { Application } from "@/types/application";
 
 interface Props {
   application: Application | null;

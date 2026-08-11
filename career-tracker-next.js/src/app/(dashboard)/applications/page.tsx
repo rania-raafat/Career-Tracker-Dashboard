@@ -4,14 +4,14 @@ import { useMemo, useState } from "react";
 import { Search, Pencil, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 
-import { Application } from "@/src/types/application";
-import EditApplicationModal from "@/src/components/ui/EditApplicationModal";
+import { Application } from "@/types/application";
+import EditApplicationModal from "@/components/ui/EditApplicationModal";
 
 import {
   getApplications,
   deleteApplication,
   updateApplication,
-} from "@/src/lib/local-storage";
+} from "@/lib/local-storage";
 
 export default function ApplicationsPage() {
   const [isModalOpen, setIsModalOpen] = useState(false);

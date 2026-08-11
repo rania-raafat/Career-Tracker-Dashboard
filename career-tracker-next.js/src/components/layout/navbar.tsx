@@ -2,7 +2,7 @@
 
 import { Menu } from "lucide-react";
 import { useEffect, useState } from "react";
-import { getProfile } from "@/src/lib/local-storage";
+import { getProfile } from "@/lib/local-storage";
 
 interface NavbarProps {
   onMenuClick: () => void;

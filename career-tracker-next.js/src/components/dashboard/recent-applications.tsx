@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { Application } from "@/src/types/application";
+import { Application } from "@/types/application";
 
 interface Props {
   applications: Application[];

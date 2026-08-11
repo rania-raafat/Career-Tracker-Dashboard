@@ -1,5 +1,5 @@
-import { Application } from "@/src/types/application";
-import { Profile } from "@/src/types/profile";
+import { Application } from "@/types/application";
+import { Profile } from "@/types/profile";
 
 const PROFILE_KEY = "profile";
 const STORAGE_KEY = "applications";

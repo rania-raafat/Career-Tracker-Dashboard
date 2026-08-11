@@ -2,12 +2,12 @@
 
 import { useEffect, useState } from "react";
 
-import StatsCards from "@/src/components/dashboard/stats-cards";
-import ApplicationChart from "@/src/components/dashboard/application-chart";
-import RecentApplications from "@/src/components/dashboard/recent-applications";
+import StatsCards from "@/components/dashboard/stats-cards";
+import ApplicationChart from "@/components/dashboard/application-chart";
+import RecentApplications from "@/components/dashboard/recent-applications";
 
-import { getApplications } from "@/src/lib/local-storage";
-import { Application } from "@/src/types/application";
+import { getApplications } from "@/lib/local-storage";
+import { Application } from "@/types/application";
 
 export default function DashboardPage() {
   const [applications, setApplications] = useState<Application[]>([]);

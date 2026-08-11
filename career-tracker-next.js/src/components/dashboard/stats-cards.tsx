@@ -1,7 +1,7 @@
 "use client";
 
 import { Briefcase, MessageSquare, CheckCircle, XCircle } from "lucide-react";
-import { Application } from "@/src/types/application";
+import { Application } from "@/types/application";
 interface Props {
   applications: Application[];
 }
