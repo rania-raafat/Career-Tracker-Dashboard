@@ -64,9 +64,8 @@ export default function ApplicationChart({
                 x2="0"
                 y2="1"
               >
-                <stop offset="5%" stopColor="#8b5cf6" stopOpacity={0.8} />
-
-                <stop offset="95%" stopColor="#8b5cf6" stopOpacity={0} />
+                <stop offset="5%" stopColor="#3b82f6" stopOpacity={0.8} />
+                <stop offset="95%" stopColor="#3b82f6" stopOpacity={0} />
               </linearGradient>
             </defs>
 
@@ -77,7 +76,7 @@ export default function ApplicationChart({
             <Area
               type="monotone"
               dataKey="applications"
-              stroke="#8b5cf6"
+              stroke="#3b82f6"
               fillOpacity={1}
               fill="url(#colorApplications)"
               strokeWidth={3}

@@ -168,7 +168,7 @@ export default function ApplicationsPage() {
               bg-zinc-900/40
               p-5
               transition-all
-              hover:border-violet-500/30
+              hover:border-blue-500/30
               "
             >
               <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
@@ -196,10 +196,10 @@ export default function ApplicationsPage() {
                     className="
                       flex h-10 w-10 items-center justify-center
                       rounded-xl
-                      bg-violet-500/10
-                      text-violet-400
+                      bg-blue-500/10
+                      text-blue-400
                       transition
-                      hover:bg-violet-500/20
+                      hover:bg-blue-500/20
                     "
                   >
                     <Pencil size={18} />

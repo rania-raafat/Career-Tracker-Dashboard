@@ -48,7 +48,7 @@ export default function StatsCards({
               bg-zinc-900/40
               backdrop-blur-xl
               p-6
-              hover:border-violet-500/40
+              hover:border-blue-500/40
               transition-all
               duration-300
             "
@@ -65,7 +65,7 @@ export default function StatsCards({
                   h-12
                   w-12
                   rounded-2xl
-                  bg-violet-600/20
+                  bg-blue-600/20
                   flex
                   items-center
                   justify-center

@@ -238,12 +238,12 @@ export default function AddApplicationPage() {
           disabled={isSubmitting}
           className="
           rounded-xl
-          bg-violet-600
+          bg-blue-600
           px-6
           py-3
           font-medium
           transition-all
-          hover:bg-violet-700
+          hover:bg-blue-700
           hover:scale-[1.02]
           disabled:opacity-50
           disabled:cursor-not-allowed

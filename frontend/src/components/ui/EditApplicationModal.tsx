@@ -190,12 +190,12 @@ export default function EditApplicationModal({
             className="
               w-full
               rounded-xl
-              bg-violet-600
+              bg-blue-600
               px-5
               py-2.5
               font-medium
               transition
-              hover:bg-violet-700
+              hover:bg-blue-700
 
               sm:w-auto
             "

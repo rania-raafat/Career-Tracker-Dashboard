@@ -1,22 +1,19 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Briefcase, Sparkles, BarChart3 } from "lucide-react";
+import { ArrowRight, Briefcase, TrendingUp, Target } from "lucide-react";
 
 export default function Home() {
   return (
     <main
       className="
-        min-h-screen
-        bg-[#09090B]
+        bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.25),transparent_40%),radial-gradient(circle_at_bottom_left,rgba(37,99,235,0.20),transparent_40%)]
         text-white
         flex
         items-center
         justify-center
-
         px-5
         py-12
-
         sm:px-8
         lg:px-12
       "
@@ -31,15 +28,15 @@ export default function Home() {
               gap-2
               rounded-full
               border
-              border-violet-500/20
-              bg-violet-500/10
+              border-blue-500/20
+              bg-blue-500/10
               px-4
               py-2
               text-sm
-              text-violet-300
+              text-blue-300
             "
           >
-            <Sparkles size={16} />
+            <Briefcase size={16} />
             Career Tracker Dashboard
           </div>
 
@@ -49,13 +46,14 @@ export default function Home() {
               text-4xl
               font-bold
               leading-tight
-
               sm:text-5xl
               lg:text-7xl
             "
           >
-            Track Your Career
-            <span className="block text-violet-500">Smarter</span>
+            Stay Organized.
+            <span className="block text-blue-400">
+              Land Opportunities Faster.
+            </span>
           </h1>
 
           <p
@@ -65,13 +63,14 @@ export default function Home() {
               max-w-3xl
               px-2
               text-base
-              text-zinc-400
-
+              text-slate-400
               sm:text-lg
               lg:text-xl
             "
           >
-            Organize job applications, monitor interviews, analyze opportunities, and stay on top of your career journey in one place.
+            Keep track of applications, interviews, offers, and career goals
+            from one clean and organized dashboard designed to help you stay
+            focused throughout your job search journey.
           </p>
 
           <div
@@ -82,34 +81,29 @@ export default function Home() {
               items-center
               justify-center
               gap-4
-
               sm:flex-row
             "
           >
             <Link
               href="/dashboard"
               className="
-                inline-flex
-                items-center
-                justify-center
-                gap-2
-
-                w-full
-                sm:w-auto
-
-                rounded-2xl
-                bg-violet-600
-
-                px-8
-                py-4
-
-                font-medium
-                transition-all
-                duration-300
-
-                hover:bg-violet-700
-                hover:scale-105
-              "
+                  inline-flex
+                  items-center
+                  justify-center
+                  gap-2
+                  w-full
+                  sm:w-auto
+                  rounded-2xl
+                  bg-blue-600
+                  px-8
+                  py-4
+                  font-medium
+                  transition-all
+                  duration-300
+                  hover:bg-blue-700
+                  active:bg-blue-800
+                  active:scale-95
+            "
             >
               Go To Dashboard
               <ArrowRight size={18} />
@@ -120,12 +114,10 @@ export default function Home() {
         {/* Features */}
         <div
           className="
-            mt-16
-
+            mt-20
             grid
             grid-cols-1
             gap-6
-
             md:grid-cols-2
             xl:grid-cols-3
           "
@@ -135,14 +127,12 @@ export default function Home() {
             className="
               rounded-3xl
               border
-              border-zinc-800
-              bg-zinc-900/40
+              border-slate-700
+              bg-slate-900
               p-6
-
               transition-all
               duration-300
-
-              hover:border-violet-500/30
+              hover:border-blue-500/40
               hover:-translate-y-1
             "
           >
@@ -155,7 +145,8 @@ export default function Home() {
                 items-center
                 justify-center
                 rounded-2xl
-                bg-violet-600/20
+                bg-blue-500/10
+                text-blue-400
               "
             >
               <Briefcase size={22} />
@@ -163,9 +154,9 @@ export default function Home() {
 
             <h3 className="text-xl font-semibold">Application Tracking</h3>
 
-            <p className="mt-3 text-zinc-400">
-              Manage all your applications, interviews, offers, and rejections
-              from one organized dashboard.
+            <p className="mt-3 text-slate-400">
+              Track every application, interview, offer, and rejection in one
+              organized workspace.
             </p>
           </div>
 
@@ -174,14 +165,12 @@ export default function Home() {
             className="
               rounded-3xl
               border
-              border-zinc-800
-              bg-zinc-900/40
+              border-slate-700
+              bg-slate-900
               p-6
-
               transition-all
               duration-300
-
-              hover:border-violet-500/30
+              hover:border-blue-500/40
               hover:-translate-y-1
             "
           >
@@ -194,17 +183,18 @@ export default function Home() {
                 items-center
                 justify-center
                 rounded-2xl
-                bg-violet-600/20
+                bg-blue-500/10
+                text-blue-400
               "
             >
-              <BarChart3 size={22} />
+              <TrendingUp size={22} />
             </div>
 
-            <h3 className="text-xl font-semibold">Analytics & Insights</h3>
+            <h3 className="text-xl font-semibold">Progress Analytics</h3>
 
-            <p className="mt-3 text-zinc-400">
-              Visualize your progress, track performance, and gain insights into
-              your job search journey.
+            <p className="mt-3 text-slate-400">
+              Monitor your application activity and understand your progress
+              with clear insights.
             </p>
           </div>
 
@@ -213,14 +203,12 @@ export default function Home() {
             className="
               rounded-3xl
               border
-              border-zinc-800
-              bg-zinc-900/40
+              border-slate-700
+              bg-slate-900
               p-6
-
               transition-all
               duration-300
-
-              hover:border-violet-500/30
+              hover:border-blue-500/40
               hover:-translate-y-1
             "
           >
@@ -233,17 +221,18 @@ export default function Home() {
                 items-center
                 justify-center
                 rounded-2xl
-                bg-violet-600/20
+                bg-blue-500/10
+                text-blue-400
               "
             >
-              <Sparkles size={22} />
+              <Target size={22} />
             </div>
 
-            <h3 className="text-xl font-semibold">Career Tools</h3>
+            <h3 className="text-xl font-semibold">Career Growth</h3>
 
-            <p className="mt-3 text-zinc-400">
-              Organize your applications, track opportunities, and manage your
-              career growth from one centralized dashboard.
+            <p className="mt-3 text-slate-400">
+              Stay focused on your goals, organize opportunities, and build a
+              consistent career strategy.
             </p>
           </div>
         </div>

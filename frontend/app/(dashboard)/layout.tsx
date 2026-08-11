@@ -12,42 +12,47 @@ export default function DashboardLayout({
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="flex min-h-screen bg-[#08090A] text-white">
+    <div className="flex min-h-screen text-white">
       <Sidebar />
 
       {open && (
         <>
           <div
             onClick={() => setOpen(false)}
-            className="fixed inset-0 bg-black/70 z-40 lg:hidden"
+            className="fixed inset-0 z-40 bg-black/70 lg:hidden"
           />
 
           <div
             className="
-      fixed
-      top-0
-      left-0
-      z-50
-      h-screen
-      w-[85%]
-      max-w-sm
-      animate-slideIn
-      lg:hidden
-      "
+              fixed
+              top-0
+              left-0
+              z-50
+              h-screen
+              w-[85%]
+              max-w-sm
+              animate-slideIn
+              lg:hidden
+            "
           >
-            <Sidebar mobile onClose={() => setOpen(false)} />
+            <Sidebar
+              mobile
+              onClose={() => setOpen(false)}
+            />
           </div>
         </>
       )}
 
       <div className="flex-1 min-w-0">
-        <Navbar onMenuClick={() => setOpen(true)} />
+        <Navbar
+          onMenuClick={() => setOpen(true)}
+        />
 
         <main
           className="
-          p-4
-          md:p-6
-          lg:p-8
+            p-4
+            md:p-6
+            lg:p-8
           "
         >
           {children}

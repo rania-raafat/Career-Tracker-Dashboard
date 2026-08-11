@@ -85,20 +85,20 @@ export default function RecentApplications({ applications }: Props) {
         <div className="overflow-x-auto">
           <table className="w-full">
             <thead>
-              <tr className="border-b border-zinc-800 bg-zinc-900/50">
-                <th className="p-5 text-left text-xs font-medium uppercase tracking-wider text-zinc-500">
+              <tr className="border-b border-zinc-800">
+                <th className="p-5 text-left text-xs font-medium uppercase tracking-wider">
                   Company
                 </th>
 
-                <th className="p-5 text-left text-xs font-medium uppercase tracking-wider text-zinc-500">
+                <th className="p-5 text-left text-xs font-medium uppercase tracking-wider">
                   Position
                 </th>
 
-                <th className="p-5 text-left text-xs font-medium uppercase tracking-wider text-zinc-500">
+                <th className="p-5 text-left text-xs font-medium uppercase tracking-wider">
                   Status
                 </th>
 
-                <th className="p-5 text-left text-xs font-medium uppercase tracking-wider text-zinc-500">
+                <th className="p-5 text-left text-xs font-medium uppercase tracking-wider">
                   Date
                 </th>
               </tr>
@@ -126,10 +126,10 @@ export default function RecentApplications({ applications }: Props) {
                         items-center
                         justify-center
                         rounded-xl
-                        bg-violet-500/10
+                        bg-blue-500/10
                         text-sm
                         font-bold
-                        text-violet-400
+                        text-blue-400
                       "
                       >
                         {app.company.charAt(0)}

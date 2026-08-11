@@ -96,7 +96,7 @@ export default function ProfilePage() {
               items-center
               justify-center
               rounded-full
-              bg-violet-600
+              bg-blue-600
               text-4xl
               font-bold
             "
@@ -110,7 +110,7 @@ export default function ProfilePage() {
               {profile.name || "Your Name"}
             </h2>
 
-            <p className="mt-1 font-medium text-violet-400">
+            <p className="mt-1 font-medium text-blue-400">
               {profile.jobTitle || "Frontend Developer"}
             </p>
 
@@ -171,7 +171,7 @@ export default function ProfilePage() {
               >
                 <p className="text-sm text-zinc-500">Success Rate</p>
 
-                <h3 className="text-xl font-bold text-violet-400">
+                <h3 className="text-xl font-bold text-blue-400">
                   {acceptanceRate}%
                 </h3>
               </div>
@@ -201,7 +201,7 @@ export default function ProfilePage() {
             </p>
           </div>
 
-          <span className="text-2xl font-bold text-violet-400">
+          <span className="text-2xl font-bold text-blue-400">
             {completionPercentage}%
           </span>
         </div>
@@ -220,7 +220,7 @@ export default function ProfilePage() {
             className="
               h-full
               rounded-full
-              bg-violet-600
+              bg-blue-600
               transition-all
               duration-500
             "
@@ -378,12 +378,12 @@ export default function ProfilePage() {
             onClick={handleSave}
             className="
               rounded-xl
-              bg-violet-600
+              bg-blue-600
               px-6
               py-3
               font-medium
               transition
-              hover:bg-violet-700
+              hover:bg-blue-700
             "
           >
             Save Changes
